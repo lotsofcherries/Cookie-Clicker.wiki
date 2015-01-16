@@ -1,0 +1,1 @@
+Disclaimer: Cookie Clicker is owned by DashNet and not me.
